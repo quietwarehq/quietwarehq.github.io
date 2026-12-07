@@ -1,21 +1,69 @@
 <!DOCTYPE html>
-<html lang="sr-Latn">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quietware</title>
-<style>
-  body{font-family:Segoe UI,system-ui,-apple-system,sans-serif;max-width:640px;margin:60px auto;padding:0 20px;line-height:1.6;color:#222;background:#fdfcff}
-  h1{color:#4b3f8f}
-</style>
+<title>Quietware - quiet tools for Windows</title>
+<meta name="description" content="Small Windows apps that run on your own computer. No account, no cloud, no tracking, never a subscription.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" hreflang="en" href="https://quietwarehq.com/">
+<link rel="alternate" hreflang="sr" href="https://quietwarehq.com/sr/">
+<link rel="stylesheet" href="/assets/home.css">
 </head>
 <body>
-<h1>Quietware</h1>
-<p>Mali, tihi alati za Windows. / Small, quiet tools for Windows.</p>
-<h2><a href="dvopis/">Dvopis</a></h2>
-<p>Ćirilica ↔ latinica, vraćanje kvačica i gramatika za srpski - sve lokalno, na vašem računaru.<br>
-Cyrillic ↔ Latin, diacritics restoration and grammar for Serbian - all local, on your computer.</p>
-<p><a href="dvopis/privacy/">Politika privatnosti / Privacy Policy</a></p>
-<p>Kontakt / Contact: <a href="mailto:podrska@quietwarehq.com">podrska@quietwarehq.com</a></p>
+<div class="wrap">
+<header>
+<a class="brand" href="/"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" fill="none" stroke="#1c1b22" stroke-width="2.5"/><circle cx="22" cy="22" r="3.2" fill="#6e56cf"/></svg>quietware</a>
+<nav>
+<a href="#apps">Apps</a><a href="#pricing">Pricing</a><a href="#principles">How we work</a><a href="#contact">Contact</a>
+<span class="lang"><span>EN</span><a href="/sr/" hreflang="sr" lang="sr">SR</a></span>
+</nav>
+</header>
+<main>
+<section class="hero">
+<p class="eyebrow">Small software for Windows</p>
+<h1>Quiet tools that run on your own computer.</h1>
+<p class="lead">Quietware makes small apps that do one thing well. No account, no cloud, no tracking - and never a subscription. Your data stays with you.</p>
+<div class="btns"><a class="btn dark" href="#apps">See the apps</a><a class="btn line" href="#pricing">How pricing works</a></div>
+</section>
+<section id="apps" class="apps">
+<article class="card">
+<div class="shot lav"><img src="/dvopis/img/dan-text.webp" alt="Dvopis text window" loading="lazy"></div>
+<div class="body">
+<div class="title"><img class="icon" src="/dvopis/img/logo.png" alt=""><h2>Dvopis</h2><span class="tags"><span class="tag once">Pay once</span><span class="tag soon">Coming soon</span></span></div>
+<p>Serbian text done right: Cyrillic ↔ Latin with one hotkey, diacritics restored, and grammar checks. Works in any app, without sending your text anywhere.</p>
+<a class="more" href="/dvopis/">Learn more</a>
+</div>
+</article>
+<article class="card">
+<div class="shot teal"><img src="/img/dream-atlas-3d.webp" alt="Dream Atlas 3D map of a dream world" loading="lazy"></div>
+<div class="body">
+<div class="title"><span class="icon da"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg></span><h2>Dream Atlas</h2><span class="tags"><span class="tag oss">Free &amp; open source</span><span class="tag soon">Coming soon</span></span></div>
+<p>Draw a map of the world you dream in and keep a dream journal right next to it. See where different dreams, moods and themes take place.</p>
+</div>
+</article>
+</section>
+<section id="pricing" class="pricing">
+<div><p class="eyebrow">Pricing</p><h2>No subscriptions. Ever.</h2><p>Every Quietware app is either free and open source, or you pay once and it is yours. No monthly fees, no renewals, nothing that stops working when you stop paying.</p></div>
+<div class="models">
+<div class="model"><b>Free &amp; open source</b><span>The code is public. Use it, read it, build on it.</span></div>
+<div class="model"><b>Pay once</b><span>One purchase. Updates within the version are included.</span></div>
+</div>
+</section>
+<section id="principles" class="rules">
+<h2>Four rules for every app</h2>
+<div class="grid4">
+<div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><h3>Runs locally</h3><p>Everything happens on your computer. Nothing waits for a server to answer.</p></div>
+<div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M3 3l18 18"/></svg><h3>No account</h3><p>Install and use it. No sign-up, no passwords, no emails you did not ask for.</p></div>
+<div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><path d="M3 3l18 18"/></svg><h3>No tracking</h3><p>No telemetry or analytics in the apps. We don't know what you write, and we don't want to.</p></div>
+<div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg><h3>Through Microsoft Store</h3><p>Installs, updates and payments go through the Store. We never ask for your card.</p></div>
+</div>
+</section>
+</main>
+<footer id="contact">
+<div><b style="color:#1c1b22">quietware</b><br>© 2026 Quietware · Pančevo, Serbia</div>
+<div class="links"><a href="mailto:podrska@quietwarehq.com">podrska@quietwarehq.com</a><a class="p" href="/dvopis/privacy/">Privacy</a></div>
+</footer>
+</div>
 </body>
 </html>
