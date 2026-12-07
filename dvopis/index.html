@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dvopis - ćirilica, latinica, kvačice i gramatika za Windows</title>
+<meta name="description" content="Dvopis: ćirilica ↔ latinica, vraćanje kvačica, zarezi, velika slova i greške u kucanju za srpski. Radi lokalno, u svakom programu na Windows-u. Javni rezultati testova.">
+<style>
+  :root{--lav:#4b3f8f;--soft:#efeafd;--line:#e2dcf5}
+  body{font-family:Segoe UI,system-ui,-apple-system,sans-serif;margin:0;line-height:1.6;color:#222;background:#fdfcff}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(135deg,#b9a8f5,#7d6be0);color:#fff;padding:56px 0 48px}
+  header h1{font-size:44px;margin:0}
+  header p{font-size:20px;margin:8px 0 24px;max-width:640px}
+  .btn{display:inline-block;background:#fff;color:var(--lav);padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:600}
+  .note{font-size:14px;opacity:.9;margin-top:10px}
+  nav.toc{margin:20px 0 0;font-size:15px}
+  nav.toc a{margin-right:14px}
+  h2{color:var(--lav);margin-top:48px}
+  h3{margin:22px 0 4px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+  .card{background:var(--soft);border-radius:10px;padding:16px 18px}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .big{font-size:30px;font-weight:700;color:var(--lav);line-height:1.2}
+  table{border-collapse:collapse;width:100%;margin-top:12px;font-size:15px}
+  th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{color:var(--lav)}
+  kbd{background:#fff;border:1px solid #ccc;border-radius:4px;padding:1px 6px;font-size:13px}
+  .small{font-size:14px;color:#555}
+  footer{margin:56px 0 32px;font-size:14px;color:#666}
+  footer a{margin-right:16px}
+  .en{color:#555;font-size:15px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Dvopis</h1>
+  <p>Ćirilica ↔ latinica, vraćene kvačice, zarezi i greške u kucanju za srpski - jednom prečicom, u bilo kom programu. Plus šabloni i projekti za dokumente koji se ponavljaju.</p>
+  <span class="btn">Uskoro u Microsoft Store-u</span>
+  <p class="note">Windows 10 i 11 · Radi lokalno, bez interneta · Besplatna verzija + prvih 7 dana sve otključano</p>
+</div></header>
+
+<main class="wrap">
+<nav class="toc"><a href="#funkcije">Funkcije</a><a href="#preciznost">Koliko je precizan</a><a href="#greske">Gde greši</a><a href="#privatnost">Privatnost</a><a href="#paketi">Paketi</a></nav>
+
+<h2>Ukratko</h2>
+<div class="grid">
+  <div class="card"><div class="big">99,9%</div>reči tačno posle vraćanja kvačica na novinskom tekstu (oko 1 greška na 800 reči)</div>
+  <div class="card"><div class="big">~98%</div>rečenica bez ijedne greške u kvačicama</div>
+  <div class="card"><div class="big">95%</div>grešaka u kucanju pronađeno u testu</div>
+  <div class="card"><div class="big">0 B</div>vašeg teksta poslato na internet</div>
+</div>
+
+<h2 id="funkcije">Funkcije</h2>
+
+<h3>Prečice u bilo kom programu</h3>
+<p>Označite tekst u Word-u, Outlook-u, pregledaču, Viber-u - bilo gde - i pritisnite prečicu. Dvopis zameni označeni tekst ispravljenim.</p>
+<table>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd></td><td>vrati kvačice (sasa → saša, cemo → ćemo)</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd></td><td>u latinicu</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd></td><td>u ćirilicu</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd></td><td>gramatika: zarezi, velika slova, greške u kucanju</td></tr>
+</table>
+
+<h3>Kvačice koje pitaju kad nisu sigurne</h3>
+<p>Dvopis vraća č, ć, š, ž i đ na osnovu cele rečenice, ne reč po reč. Kad su obe varijante moguće (suma ili šuma, kuca ili kuća), ne pogađa naslepo: reč označi senf-žutom bojom i pita vas. Možete ići redom kroz pitanja ili kliknuti bilo koju reč. Odgovor možete sačuvati kao pravilo za ubuduće.</p>
+
+<h3>Gramatika</h3>
+<ul>
+<li><b>Zarezi</b> - predlaže zareze koji nedostaju (npr. pre „a", „ali", „dok") i, opciono, briše one koji su sigurno višak.</li>
+<li><b>Veliko slovo na početku rečenice</b> - ali ne posle skraćenica, datuma, brojeva i inicijala (d.o.o., npr., 13.05.2012.).</li>
+<li><b>Greške u kucanju</b> - „dokumnetaciju" → „dokumentaciju", „predhodno" → „prethodno", „nebi" → „ne bi".</li>
+<li><b>Pokvarena slova</b> - latinične reči u koje su se ušunjala ćirilična slova (lјudi → ljudi).</li>
+</ul>
+<p>Gramatika <b>nikad sama ne menja tekst</b>: svaki predlog vidite i prihvatate ili odbijate. Ćirilični tekst se proverava isto kao latinični.</p>
+
+<h3>Dokumenti</h3>
+<ul>
+<li>Word, Excel i PowerPoint (.docx, .xlsx, .pptx) - konverzija i vraćanje kvačica uz očuvano formatiranje.</li>
+<li>Tekstualni fajlovi: .txt, .md, .csv i titlovi .srt.</li>
+<li>Gramatika u Word-u kao <b>praćene izmene</b> (Track Changes) - svaku prihvatate ili odbacujete u samom Word-u.</li>
+<li>Prevucite fajlove ili ceo folder i obradite ih odjednom.</li>
+<li>Prikaz „Uporedi" - original i rezultat jedan pored drugog, sa istim pitanjima za nesigurne reči.</li>
+</ul>
+
+<h3>Pisanje, šabloni i projekti</h3>
+<p>Za ugovore, punomoćja, fakture i sve dokumente koji se ponavljaju sa drugim imenima i iznosima.</p>
+<ul>
+<li><b>Pisanje</b> - uređivač dokumenata kao u Word-u: naslovi, liste, citati, pregled strukture sa strane i brze oznake (# naslov, - lista, 1. numerisano).</li>
+<li><b>Šabloni</b> - označite ime, JMBG, iznos ili datum u dokumentu i kliknite „Napravi polje". Šablone delite po kategorijama i oznakama.</li>
+<li><b>Projekti</b> - klijent, predmet ili posao na jednom mestu. Podatke upišete jednom, a „Novo iz šablona" ih sam popuni u svaki novi dokument.</li>
+<li><b>Brojevi slovima</b> - 1.250,10 din → „hiljadu dvesta pedeset dinara i 10/100", za iznose i datume. Spojeno (kao na čekovima) ili odvojeno po pravopisu. Polje „Iznos slovima" se samo popuni iz polja „Iznos".</li>
+<li><b>Provera prema projektu</b> - proverava da li su JMBG, broj računa i iznos svuda isti. „Ispravi prema projektu" pravi ispravljenu kopiju, original ostaje.</li>
+<li><b>Verzije</b> - dokument se sam čuva svaka 3 minuta; vidite šta se promenilo i vraćate staru verziju.</li>
+<li><b>Izvoz</b> - Word (.docx), PDF, OpenOffice (.odt), Markdown i txt.</li>
+</ul>
+
+<h3>Fajlovi, oznake i automatizacija</h3>
+<ul>
+<li><b>Praćeni folderi</b> - Dvopis prikazuje dokumente iz foldera koje izaberete; ništa ne menja dok mu ne kažete.</li>
+<li><b>Oznake</b> - u bojama, po klijentu ili vrsti posla (Ugovori, Hitno, Klijent A). Neke važe za fajlove, neke za šablone; filtrirate i pretražujete po njima.</li>
+<li><b>Automatsko lepljenje oznaka</b> - pravila tipa „posle Gramatike dodaj oznaku Lektorisano na kopiju" ili „posle konverzije u ćirilicu ukloni oznaku Za obradu". Ugrađena oznaka „Obrađen" se lepi sama na original.</li>
+<li><b>Pregled pre čuvanja</b> - svaka obrada fajla prvo pokaže original levo i rezultat desno; ništa se ne upisuje dok ne kliknete „Sačuvaj". Po želji rezultat ide u kopiju pored originala ili preko originala, uz rezervnu kopiju.</li>
+</ul>
+
+<h3>Alati</h3>
+<ul>
+<li><b>Preimenuj fajlove</b> - imena fajlova i foldera u latinicu, ćirilicu, sa kvačicama ili bez njih, uz pregled pre promene i dugme „Vrati imena".</li>
+<li><b>Popravi pokvarena slova</b> - „KuÄ‡a, Å¡ta" → „Kuća, šta" (tekst pokvaren pogrešnim kodiranjem).</li>
+<li><b>Proveri pre slanja</b> - pokaže reči kojima fale kvačice, bez menjanja teksta.</li>
+<li><b>Doslednost dokumenta</b> - nađe reči napisane na dva načina (uopšte / uopste).</li>
+<li><b>Statistika teksta</b> - broj reči i znakova, pismo, udeo reči bez kvačica, vreme čitanja.</li>
+<li><b>Moj rečnik</b> - vaša pravila (imena firmi, termini, „ne diraj ovu reč"), sa kategorijama i pretragom koja prašta greške.</li>
+<li><b>Istorija</b> - sve obrade na jednom mestu, sa poništavanjem.</li>
+</ul>
+
+<h2 id="preciznost">Koliko je precizan</h2>
+<p>Modele smo merili na tekstovima koje <b>nikad nisu videli tokom učenja</b>: vesti, pravni tekstovi, veb tekstovi, Vikipedija i tvitovi. Brojevi ispod su iz tih testova, ne iz reklame.</p>
+
+<h3>Vraćanje kvačica</h3>
+<table>
+<tr><th>Vrsta teksta</th><th>Tačnih reči</th><th>Reči kojima trebaju kvačice - pogođeno</th><th>Pogrešno izmenjenih reči</th><th>Otprilike</th></tr>
+<tr><td>Vesti (SETimes)</td><td>99,88%</td><td>99,4%</td><td>0,03%</td><td>1 greška na ~800 reči</td></tr>
+<tr><td>Vikipedija</td><td>99,70%</td><td>98,4%</td><td>0,07%</td><td>1 na ~330 reči</td></tr>
+<tr><td>Veb tekst (novi, neviđeni)</td><td>99,79%</td><td>99,2%</td><td>0,11%</td><td>1 na ~480 reči</td></tr>
+<tr><td>Tvitovi (neformalno)</td><td>99,45%</td><td>98,0%</td><td>0,27%</td><td>1 na ~180 reči</td></tr>
+</table>
+<p class="small">Na vestima je oko 98% rečenica potpuno bez greške. Sistem: statistički jezički model naučen na 1 milijardu reči srpskog teksta (CC0 korpusi MaCoCu i CLASSLA-web) + mala neuronska mreža za retke i dvosmislene reči.</p>
+
+<h3>Gramatika (zarezi i velika slova)</h3>
+<table>
+<tr><th>Vrsta teksta</th><th>Tačnih predloga</th><th>Lažnih uzbuna na ispravnom tekstu</th><th>Pronađeno grešaka</th></tr>
+<tr><td>Pravni tekstovi</td><td>98,8%</td><td>0,25 na 1.000 reči</td><td>~48%</td></tr>
+<tr><td>Vesti</td><td>99,2%</td><td>0,19 na 1.000 reči</td><td>~52%</td></tr>
+<tr><td>Tekst bez ijednog zareza</td><td>87-91%</td><td>-</td><td>48-61% zareza</td></tr>
+</table>
+<p class="small">Gramatika je namerno podešena da bude tiha: radije propusti zarez nego da vas zatrpa pogrešnim predlozima. Na ispravnom tekstu od 4 strane (oko 2.000 reči) očekujte najviše jedan nepotreban predlog.</p>
+
+<h3>Greške u kucanju</h3>
+<table>
+<tr><th>Pronađeno</th><th>Tačna reč prva u predlogu</th><th>Tačna reč među prva 3</th><th>Lažne uzbune na ispravnim vestima</th></tr>
+<tr><td>95%</td><td>87%</td><td>93%</td><td>~0,15 na 1.000 reči</td></tr>
+</table>
+
+<h2 id="greske">Gde greši i šta realno da očekujete</h2>
+<ul>
+<li><b>Dvosmislene reči.</b> Najčešća greška: reči koje postoje i sa kvačicama i bez njih, a značenje zavisi od šireg konteksta (Maša/Masa, Ruska/Ruška, naš/nas). Za ove reči Dvopis najčešće pita umesto da pogađa.</li>
+<li><b>Strana i retka imena.</b> Ponekad doda kvačicu gde ne treba (Santos → Santoš) ili je ne doda retkom prezimenu. Rešenje: dodajte ime u Moj rečnik jednom i više se neće ponoviti.</li>
+<li><b>Ijekavica.</b> Model je učen pretežno na ekavici; ijekavski tekst radi, ali sa nešto više grešaka.</li>
+<li><b>Skraćenice velikim slovima</b> (do 4 slova) ostaju kako su napisane.</li>
+<li><b>Zarezi pre „koji" i „i"</b> - tu Dvopis za sada ne predlaže zareze; pravila zavise od značenja rečenice.</li>
+<li><b>Greške u kucanju koje daju drugu pravu reč</b> („dama" umesto „dana") i reči sa velikim početnim slovom (imena) se ne proveravaju.</li>
+<li><b>Padeži i slaganje reči</b> nisu deo ove verzije.</li>
+</ul>
+<p><b>Realno:</b> za e-mail ili dopis od jedne strane, Dvopis će vratiti praktično sve kvačice, a vi ćete možda odgovoriti na jedno ili dva pitanja. Za važne dokumente (ugovori, tekstovi za objavu) i dalje preporučujemo da pročitate rezultat - Dvopis vam štedi vreme, ali ne zamenjuje lektora.</p>
+
+<h2 id="privatnost">Privatnost</h2>
+<p>Sve se obrađuje na vašem računaru. Tekst i dokumenti nikad ne napuštaju uređaj - nema naloga, reklama ni praćenja. <a href="privacy/">Politika privatnosti</a></p>
+
+<h2 id="paketi">Paketi</h2>
+<table>
+<tr><th></th><th>Besplatno</th><th>Pro<br><span class="small">za one koji pišu</span></th><th>Profesionalni<br><span class="small">za kancelariju</span></th></tr>
+<tr><td>Cena</td><td>0</td><td>$14.99 jednom</td><td>$34.99 jednom</td></tr>
+<tr><td>Tekst u aplikaciji</td><td>neograničeno</td><td>neograničeno</td><td>neograničeno</td></tr>
+<tr><td>Prečice</td><td>20 dnevno</td><td>neograničeno</td><td>neograničeno</td></tr>
+<tr><td>Dokumenti</td><td>2 fajla dnevno</td><td>do 10 odjednom</td><td>ceo folder odjednom</td></tr>
+<tr><td>Gramatika</td><td>2.000 reči dnevno</td><td>neograničeno</td><td>neograničeno</td></tr>
+<tr><td>Preimenovanje</td><td>do 20 stavki</td><td>neograničeno</td><td>neograničeno</td></tr>
+<tr><td>Moj rečnik</td><td>do 20 pravila</td><td>neograničeno</td><td>neograničeno</td></tr>
+<tr><td>Istorija</td><td>7 dana</td><td>cela</td><td>cela</td></tr>
+<tr><td>Posmatrani folderi</td><td>1</td><td>neograničeno</td><td>neograničeno</td></tr>
+<tr><td>Pisanje, brojevi slovima, verzije, izvoz</td><td>da</td><td>da</td><td>da</td></tr>
+<tr><td>Šabloni</td><td>do 2</td><td>do 2</td><td>neograničeno</td></tr>
+<tr><td>Projekti</td><td>1</td><td>1</td><td>neograničeno</td></tr>
+<tr><td>Provera i ispravka dokumenata prema projektu</td><td>-</td><td>-</td><td>da</td></tr>
+<tr><td>Gramatika u Word-u kao praćene izmene</td><td>-</td><td>-</td><td>da</td></tr>
+<tr><td>Automatsko lepljenje oznaka (sopstvena pravila)</td><td>samo „Obrađen"</td><td>samo „Obrađen"</td><td>da</td></tr>
+</table>
+<p>Kupovina jednom važi za sve 1.x verzije. Prvih 7 dana sve je otključano. Iz Pro u Profesionalni prelazite doplatom od $19.99.</p>
+
+<p class="en"><b>English:</b> Dvopis converts Serbian text between Cyrillic and Latin, restores missing diacritics (99.9% of words correct on news text), suggests commas and capitals and catches typos - with one hotkey, in any Windows app. When a word is ambiguous it asks instead of guessing. Everything runs locally on your PC; nothing is sent online. Coming soon to the Microsoft Store.</p>
+</main>
+
+<footer class="wrap">
+  <a href="privacy/">Privatnost / Privacy</a>
+  <a href="mailto:podrska@quietwarehq.com">Kontakt / Contact</a>
+  <span>© 2026 Quietware</span>
+</footer>
+</body>
+</html>
