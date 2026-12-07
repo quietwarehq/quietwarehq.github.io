@@ -27,15 +27,14 @@ h1{margin:0;font-size:clamp(40px,6vw,64px);line-height:1.05;letter-spacing:-.035
 .shot{padding:32px 32px 0;height:300px;overflow:hidden}
 .shot img{width:100%;border-radius:10px 10px 0 0;display:block}
 .shot.lav{background:#f1edfc}.shot.lav img{box-shadow:0 12px 40px rgba(60,40,140,.18)}
-.shot.teal{background:#e4f0ef}.shot.teal img{box-shadow:0 12px 40px rgba(20,70,70,.2)}
+.shot.gold{background:#f6efdf}.shot.gold img{box-shadow:0 12px 40px rgba(110,80,20,.18)}
 .body{padding:28px 32px 32px;display:flex;flex-direction:column;gap:14px;flex-grow:1}
 .title{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .title h2{margin:0;font-size:26px;letter-spacing:-.02em}
 .icon{width:40px;height:40px;border-radius:10px}
-.icon.da{background:#1f5f5b;display:flex;align-items:center;justify-content:center}
 .tags{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px}
-.tag.once{background:#efebfb;color:#4b3a9e}.tag.soon{background:#f1eee6;color:#6b5a1d}.tag.oss{background:#e2f1ee;color:#1f5f5b}
+.tag.once{background:#efebfb;color:#4b3a9e}.tag.soon{background:#f1eee6;color:#6b5a1d}.tag.oss{background:#eceaf7;color:#4b47a6}
 .body p{margin:0;font-size:16px;line-height:1.55;color:var(--mute)}
 .more{font-weight:600;font-size:15px;padding-top:6px}
 .pricing{background:var(--ink);color:#fff;border-radius:24px;padding:56px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;margin-bottom:96px}
